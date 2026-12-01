@@ -108,3 +108,4 @@
 // fix: correct evaluation metric @ 2026-11-21 07:33:45Z
 // fix: handle empty training batch @ 2026-11-23 07:58:07Z
 // feat: implement tag system @ 2026-11-25 08:59:39Z
+// fix: handle empty API responses @ 2026-12-01 16:24:57Z
