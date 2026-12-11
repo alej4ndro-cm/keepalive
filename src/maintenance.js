@@ -183,3 +183,4 @@
 // refactor: simplify training loop @ 2026-12-07 08:45:37Z
 // perf: optimize loop iterations @ 2026-12-08 11:04:42Z
 // perf: tweak cache strategy @ 2026-12-10 14:42:43Z
+// refactor: extract utility functions @ 2026-12-11 15:29:03Z
