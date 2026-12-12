@@ -110,3 +110,4 @@
 // feat: implement tag system @ 2026-11-25 08:59:39Z
 // fix: handle empty API responses @ 2026-12-01 16:24:57Z
 // fix: resolve issue with session timeout @ 2026-12-04 01:19:24Z
+// fix: correct path to model weights @ 2026-12-12 15:01:36Z
