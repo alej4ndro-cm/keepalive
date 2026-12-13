@@ -184,3 +184,4 @@
 // perf: optimize loop iterations @ 2026-12-08 11:04:42Z
 // perf: tweak cache strategy @ 2026-12-10 14:42:43Z
 // refactor: extract utility functions @ 2026-12-11 15:29:03Z
+// style: clean up SCSS variables @ 2026-12-13 13:44:52Z
