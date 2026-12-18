@@ -113,3 +113,4 @@
 // fix: correct path to model weights @ 2026-12-12 15:01:36Z
 // feat: enable document embedding search @ 2026-12-14 14:40:19Z
 // feat: enable email notifications @ 2026-12-14 14:40:30Z
+// fix: resolve shape mismatch in tensors @ 2026-12-18 05:44:26Z
