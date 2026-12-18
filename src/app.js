@@ -114,3 +114,4 @@
 // feat: enable document embedding search @ 2026-12-14 14:40:19Z
 // feat: enable email notifications @ 2026-12-14 14:40:30Z
 // fix: resolve shape mismatch in tensors @ 2026-12-18 05:44:26Z
+// feat: improve dashboard layout @ 2026-12-18 05:44:34Z
